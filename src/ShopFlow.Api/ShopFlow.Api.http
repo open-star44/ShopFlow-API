@@ -1,0 +1,26 @@
+@ShopFlow.Api_HostAddress = http://localhost:5296
+
+### Register
+POST {{ShopFlow.Api_HostAddress}}/api/v1/auth/register
+Content-Type: application/json
+
+{
+  "email": "you@example.com",
+  "displayName": "You",
+  "password": "Password123!"
+}
+
+### Login
+POST {{ShopFlow.Api_HostAddress}}/api/v1/auth/login
+Content-Type: application/json
+
+{
+  "email": "demo@shopflow.dev",
+  "password": "Demo1234!"
+}
+
+### List products
+GET {{ShopFlow.Api_HostAddress}}/api/v1/products?activeOnly=true
+
+### Health
+GET {{ShopFlow.Api_HostAddress}}/health

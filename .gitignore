@@ -1,0 +1,32 @@
+# Build
+bin/
+obj/
+out/
+*.user
+*.suo
+*.cache
+*.dll
+*.pdb
+*.exe
+
+# IDE / OS
+.vs/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Data & secrets
+*.db
+*.db-shm
+*.db-wal
+appsettings.*.local.json
+.env
+secrets.json
+
+# Test / coverage
+TestResults/
+coverage/
+*.trx
+*.coverage
