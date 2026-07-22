@@ -1,6 +1,6 @@
 # ShopFlow API
 
-ASP.NET Core **Clean Architecture** catalog & orders API — JWT auth, CQRS (MediatR), EF Core + SQLite, validation, health checks, Docker, and tests.
+ASP.NET Core Clean Architecture catalog & orders API — JWT auth, CQRS (MediatR), EF Core + SQLite, validation, health checks, Docker, and tests.
 
 Built as a public portfolio project to demonstrate modern .NET backend skills.
 
